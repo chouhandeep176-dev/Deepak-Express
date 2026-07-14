@@ -14,7 +14,9 @@ Each folder is an independent Express app.
 
 ### 1. Clone the repository
 
-git clone https://github.com/your-username/your-repo.git cd your-repo
+git clone https://github.com/your-username/your-repo.git 
+<br>
+cd your-repo
 
 ### 2. Choose a project
 
