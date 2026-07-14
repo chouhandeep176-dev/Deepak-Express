@@ -37,7 +37,7 @@ secretKey=your_jwt_secret
 <br>
 PORT=3000
 <br>
-(other folders ignored but .gitignore)
+(other folders ignored by .gitignore)
 
 ### 5. Run the server
 
